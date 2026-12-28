@@ -1139,7 +1139,7 @@
         minBitRate="64000" maxBitRate="120000000"
         minFrameWidth="176" maxFrameWidth="3840"
         minFrameHeight="144" maxFrameHeight="2160"
-        minFrameRate="1" maxFrameRate="60" />
+        minFrameRate="1" maxFrameRate="240" />
 
     <VideoEncoderCap name="h263" enabled="true"
         minBitRate="64000" maxBitRate="80000000"
@@ -1157,7 +1157,7 @@
         minBitRate="64000" maxBitRate="120000000"
         minFrameWidth="176" maxFrameWidth="3840"
         minFrameHeight="144" maxFrameHeight="2160"
-        minFrameRate="1" maxFrameRate="60" />
+        minFrameRate="1" maxFrameRate="240" />
 
     <AudioEncoderCap name="aac" enabled="true"
         minBitRate="8192" maxBitRate="256000"
