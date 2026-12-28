@@ -21,5 +21,6 @@ $(call soong_config_set,exynos_camera,secure_camera_rotation,0)
 
 # Boolean variables
 $(call soong_config_set_bool,exynos_camera,use_camera_exynos9820_meta,true)
+$(call soong_config_set_bool,exynos_camera,uses_3aa_dng,true)
 $(call soong_config_set_bool,exynos_camera,uses_slsi_plugin,true)
 $(call soong_config_set_bool,exynos_camera,uses_slsi_vendor_tags,true)
